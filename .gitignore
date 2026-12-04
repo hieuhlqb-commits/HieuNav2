@@ -36,3 +36,27 @@ local.properties
 tmp/
 temp/
 .cache/
+
+# HieuNav generated map data
+map-data/**
+!map-data/.gitkeep
+
+# Valhalla build artifacts
+*.gph
+*.bin
+
+# Local Python environments and caches
+.venv*/
+__pycache__/
+
+# Local databases and backups
+*.bak
+*.bak_*
+*.broken*
+*.stable*
+*.db
+*.sqlite
+
+# Generated audit datasets (retain Markdown and TXT summaries)
+reports/*.csv
+reports/*.json
