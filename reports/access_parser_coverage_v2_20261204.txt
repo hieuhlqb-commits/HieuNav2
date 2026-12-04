@@ -1,0 +1,72 @@
+========== COVERAGE THEO KEY ==========
+
+access:conditional: 22
+  SUPPORTED        21 (95.5%)
+  UNSUPPORTED       1 (4.5%)
+
+bus:conditional: 57
+  SUPPORTED        57 (100.0%)
+
+coach:conditional: 3
+  SUPPORTED         3 (100.0%)
+
+goods:conditional: 14
+  SUPPORTED        14 (100.0%)
+
+hgv:conditional: 339
+  SUPPORTED       338 (99.7%)
+  UNSUPPORTED       1 (0.3%)
+
+hgv_articulated:conditional: 40
+  SUPPORTED        40 (100.0%)
+
+motor_vehicle:conditional: 389
+  SUPPORTED       330 (84.8%)
+  UNSUPPORTED      59 (15.2%)
+
+motorcar:conditional: 42
+  SUPPORTED        39 (92.9%)
+  UNSUPPORTED       3 (7.1%)
+
+motorcycle:conditional: 67
+  SUPPORTED        67 (100.0%)
+
+psv:conditional: 17
+  SUPPORTED        17 (100.0%)
+
+taxi:conditional: 3
+  SUPPORTED         3 (100.0%)
+
+vehicle:conditional: 4
+  UNSUPPORTED       4 (100.0%)
+
+========== CÚ PHÁP CHƯA HỖ TRỢ / LỖI ==========
+  44 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   5 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Dec 19 23:00-24:00, Dec 20 00:00-04:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   4 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Apr 29 20:00-23:59; Apr 30 00:00-14:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   3 | UNSUPPORTED  | motorcar:conditional | no @ (Jan 14-Feb 18 06:00-08:00, Jan 14-Feb 18 16:00-20:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   3 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Apr 18 21:00-23:59, Apr 27 07:00-12:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   2 | UNSUPPORTED  | vehicle:conditional | no @ (Jul 19 14:00-23:59; Jul 20 00:00-01:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   1 | UNSUPPORTED  | hgv:conditional | yes
+     Lý do: MISSING_AT_SEPARATOR
+   1 | UNSUPPORTED  | vehicle:conditional | no @ (Apr 29 20:00-23:59; Apr 30 00:00-14:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   1 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Sa-Su 18:30-23:00; 2027 Sep 02 19:15-23:59; 2027 Sep 02 19:15-23:59)
+     Lý do: UNSUPPORTED_SCHEDULE
+   1 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Apr 22 16:30-23:59; Apr 23 00:01-02:00; Apr 25 16:30-23:59; Apr 26 00:01-02:00; Apr 27 02:00-13:00; Apr 30 02:00-14:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   1 | UNSUPPORTED  | motor_vehicle:conditional | no @ (Apr 29 17:00-23:59; Apr 30 00:00-14:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   1 | UNSUPPORTED  | vehicle:conditional | no @ (Sa,Su 18:00-22:00)
+     Lý do: UNSUPPORTED_SCHEDULE
+   1 | UNSUPPORTED  | access:conditional | no @ (06:00-09:00)bicycle=no
+     Lý do: UNSUPPORTED_SCHEDULE
+
+Tổng số tag thuộc nhóm quyền lưu thông: 997
+Tổng số tag chưa hỗ trợ/lỗi: 68

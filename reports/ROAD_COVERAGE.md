@@ -1,0 +1,405 @@
+# HieuNav 2.0 - Vietnam OSM Inventory
+
+Generated: 2026-12-03T15:47:33.984726+00:00
+
+## Roads
+
+- Total highway ways: 3,166,038
+- Named ways: 229,867
+- Ways with lane tags: 70,200 tag occurrences
+
+### Highway types
+
+- residential: 1,680,924
+- service: 867,499
+- track: 147,948
+- footway: 147,125
+- unclassified: 75,944
+- path: 62,689
+- tertiary: 56,907
+- secondary: 33,295
+- trunk: 21,608
+- primary: 21,597
+- construction: 7,900
+- motorway: 7,867
+- primary_link: 5,710
+- trunk_link: 5,605
+- secondary_link: 4,776
+- living_street: 4,453
+- motorway_link: 3,386
+- steps: 2,905
+- tertiary_link: 2,861
+- pedestrian: 2,648
+- cycleway: 898
+- proposed: 721
+- road: 363
+- corridor: 119
+- services: 65
+- rest_area: 49
+- platform: 46
+- proposal: 32
+- raceway: 31
+- busway: 21
+- elevator: 15
+- escape: 15
+- emergency_bay: 6
+- traffic_island: 2
+- no: 1
+- sesvice: 1
+- silewalk: 1
+- residential_link: 1
+- via_ferrata: 1
+- bridleway: 1
+- bus_guideway: 1
+- alley: 1
+
+### Lane tags
+
+- lanes: 69,369
+- lanes:forward: 425
+- lanes:backward: 406
+
+### Turn lane tags
+
+- turn:lanes: 1,697
+- turn:lanes:forward: 194
+- turn:lanes:backward: 198
+
+## Traffic infrastructure
+
+- Traffic signals: 8,233
+- Stop signs: 11
+- Give-way signs: 19
+
+### Traffic signs
+
+- yes: 654
+- maxspeed: 91
+- city_limit: 15
+- hazard: 4
+- stop: 3
+- VN:102: 3
+- P.102: Wrong way: 3
+- W.245a: Slow down: 3
+- distance_marker: 2
+- maxheight: 2
+- overtaking: 2
+- Cấm ô tô rẽ trái từ 6:00AM đến 22:00PM: 2
+- Go straight/ Turn right: 2
+- motorcycle:conditional=no @ (displacement < 70cc),P.110a: No bicycles, P.110b: No cargo bicycles, P.112: No pedestrians, P.113: No handcarts: 2
+- W.227: Construction site ahead: 2
+- residential: 1
+- VN:302a: 1
+- VN:402: 1
+- VN:401,127[60]: 1
+- VN:P.102: 1
+- VN:P.103c: 1
+- VN:P.130: 1
+- Junction: 1
+- VN:R.420: 1
+- Go straight/ Turn left: 1
+- IE.466: Show one-way exit diagrams at all intersections on the road expressway: 1
+- W.207b: Road junction with priority: 1
+- I.423b: Pedestrian crossing: 1
+- W.247: Attention to the parked car: 1
+- P.123a: No left turn: 1
+- W.208: Give way: 1
+- W.221b: Road bump: 1
+- R.302a: Keep right: 1
+- signal: 1
+- Đi chậm: 1
+
+## Turn restrictions
+
+- Restriction relations: 3,790
+- Conditional restrictions: 1,381
+- restriction=only_left_turn: 22
+- restriction=only_straight_on: 65
+- restriction=no_left_turn: 862
+- restriction:conditional=no_left_turn @ (16:00-18:00): 7
+- restriction=no_right_turn: 572
+- restriction:conditional=no_left_turn @ (06:00-09:00,16:00-19:00): 39
+- restriction:conditional=no_left_turn @ (06:00-09:00,16:00-20:00): 18
+- restriction:conditional=no_left_turn @ (06:00-22:00): 151
+- restriction=no_u_turn: 632
+- restriction=no_straight_on: 170
+- restriction:conditional=no_right_turn @ (06:00-22:00): 145
+- restriction:conditional=no_u_turn @ (06:00-22:00): 38
+- restriction:conditional=no_right_turn @ (weight > 7.5): 2
+- restriction:conditional=no_left_turn @ (weight > 7.5): 1
+- restriction:conditional=no_left_turn @ (Mo-Fr 06:00-09:00,16:00-19:30): 5
+- restriction:conditional=no_right_turn @ (Fr 19:00-23:59; Sa-Su 00:00-23:59): 14
+- restriction:conditional=no_left_turn @ (Mo-Fr 06:00-09:00): 1
+- restriction:conditional=no_left_turn @ (06:00-9:00,16:00-19:30): 1
+- restriction:conditional=no_u_turn @ (06:00-09:00,16:00-19:30): 10
+- restriction:conditional=no_left_turn @ (Fr 18:00-23:59, Sa-Su 00:00-23:59): 1
+- restriction:conditional=no_left_turn @ (06:00-20:00): 8
+- restriction:conditional=no_left_turn @ (06:00-08:30,16:30-18:00): 2
+- restriction:conditional=no_u_turn @ (06:00-09:00,16:00-19:00): 10
+- restriction:conditional=no_left_turn @ 06:00-22:00: 3
+- restriction:conditional=no_left_turn @ (06:00-08:00,10:30-12:00,16:00-18:00): 1
+- restriction:conditional=no_left_turn @ (06:00-15:00): 1
+- restriction:conditional=no_u_turn @ (06:00-15:00): 2
+- restriction:conditional=no_u_turn @ (06:00-09:00,16:00-20:00): 7
+- restriction:conditional=no_right_turn @ 06:00-22:00: 1
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:00-19:00): 15
+- restriction:conditional=no_right_turn @ (06:00-08:30,16:00-20:30): 3
+- restriction:conditional=no_left_turn @ (06:00-08:30,16:00-20:30): 5
+- restriction:conditional=no_left_turn @ (06:30-08:30,16:00-18:00): 3
+- restriction:conditional=no_left_turn @ (06:00-21:00): 5
+- restriction:conditional=no_u_turn @ (06:00-08:00,16:00-18:00): 16
+- restriction:conditional=no_left_turn @ (11:00-12:00,17:00-18:00): 1
+- restriction:conditional=no_left_turn @ (06:00-09:00,16:00-19:30): 27
+- restriction:conditional=no_left_turn @ (05:00-22:00): 1
+- restriction=only_u_turn: 4
+- restriction:conditional=no_left_turn @ (05:30-09:00,15:30-18:00): 1
+- restriction=only_right_turn: 45
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:00-18:00): 25
+- restriction:conditional=no_left_turn @ (06:00-08:00,11:00-13:00,16:00-18:00): 4
+- restriction:conditional=only_right_turn @ (06:00-08:00,16:00-18:00): 1
+- restriction:conditional=only_straight_on @ (06:00-08:00,16:00-18:00): 1
+- restriction:conditional=no_right_turn @ (06:00-08:00,10:00-14:00,16:00-18:00): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00,10:00-14:00,16:00-18:00): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00, 16:00-18:00): 4
+- restriction:motorcar=no_u_turn: 3
+- restriction:conditional=no_left_turn @ (06:00-18:00,16:00-18:00): 1
+- restriction:conditional=no_left_turn @ (06:30-08:30,16:30-19:00): 1
+- restriction:conditional=no_right_turn @ (06:00-08:30,16:00-18:30): 3
+- restriction:conditional=no_u_turn @ (06:00-08:00,16:00-19:00): 7
+- restriction:conditional=no_u_turn @ (06:00-20:00): 6
+- restriction:conditional=no_right_turn @ (06:00-20:00): 3
+- restriction:conditional=no_u_turn @ (06:00-21:00): 2
+- restriction:conditional=no_right_turn @ (Mo-Fr 06:00-07:00,16:00-17:00): 3
+- restriction:conditional=no_left_turn @ (17:00-19:00): 7
+- restriction:conditional=no_right_turn @ (06:00-09:00,16:00-19:00): 11
+- restriction:conditional=no_u_turn @ (06:00-09:00): 1
+- restriction:conditional=no_left_turn @ (16:00-19:00): 19
+- restriction:conditional=no_right_turn @ (11:00-12:00,17:00-18:00): 1
+- restriction:conditional=no_left_turn @ 06:00-20:00: 1
+- restriction:conditional=no_left_turn @ (19:00-23:59): 1
+- restriction:conditional=no_left_turn @ (16:00-20:00): 3
+- restriction:conditional=no_right_turn @ (06:00-08:00,16:00-18:00): 19
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:30-19:30): 2
+- restriction:conditional=no_straight_on @ (11:00-13:00,16:00-18:00): 1
+- restriction:conditional=no_right_turn @ (16:00-19:00): 9
+- restriction:conditional=no_straight_on @ (06:00-22:00): 135
+- restriction:conditional=no_left_turn @ (15:00-20:00): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00,16:00-19:00): 21
+- restriction:conditional=no_left_turn @ (06:00-08:30,16:00-18:30): 2
+- restriction:conditional=no_straight_on @ (06:00-08:30,16:00-18:30): 2
+- restriction:conditional=no_left_turn @ (07:00-08:00,17:00-18:00): 3
+- restriction:conditional=no_straight_on @ (07:00-08:00,17:00-18:00): 2
+- restriction:conditional=no_straight_on @ (11:00-12:00,17:00-18:00): 1
+- restriction:conditional=no_u_turn @ (16:00-20:00): 1
+- restriction:conditional=no_left_turn @ (Mo-Fr 06:00-07:00,16:00-17:00): 2
+- restriction:conditional=no_straight_on @ (06:00-20:00): 3
+- restriction:conditional=no_left_turn @ (06:00:08:00,16:00-19:00): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:00-20:00): 8
+- restriction:conditional=no_straight_on @ (06:00-08:00,16:00-19:00): 2
+- restriction:conditional=no_right_turn @ (06:00-08:00,16:00-19:00): 2
+- restriction:conditional=no_straight_on @ (06:00-08:00,16:00-18:00): 18
+- restriction:conditional=no_straight_on @ (06:00-08:00,11:00-13:00,16:00-18:00): 3
+- restriction:conditional=no_right_turn @ (06:00-08:00,11:00-13:00,16:00-18:00): 4
+- restriction:conditional=no_left_turn @ (07:00-09:00,16:00-18:00): 1
+- restriction:conditional=no_right_turn @ (07:00-09:00,16:00-18:00): 1
+- restriction:conditional=no_straight_on @ (07:00-09:00,16:00-18:00): 2
+- restriction:conditional=no_left_turn @ (06:00-09:00,16:30-19:30): 1
+- restriction:conditional=no_right_turn @ (06:30-19:30): 1
+- restriction:conditional=no_straight_on @ (06:30-19:30): 5
+- restriction:conditional=no_left_turn @ (06:30-19:30): 4
+- restriction:conditional=no_right_turn @ (06:00-09:00,16:00-19:30): 33
+- restriction:conditional=no_left_turn @ (06:30-08:30,16:30-18:30): 2
+- restriction:conditional=no_straight_on @ (07:00-08:30,10:30-11:30,16:00-18:00): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00,16:00-19:30): 24
+- restriction:conditional=no_right_turn @ (22:00-05:00): 5
+- restriction:conditional=no_left_turn @ (22:00-05:00): 2
+- restriction:conditional=no_left_turn @ (21:00-06:00): 1
+- restriction:conditional=no_right_turn @ (21:00-06:00): 1
+- restriction:conditional=no_straight_on @ (06:00-18:00): 3
+- restriction:conditional=no_u_turn @ (16:00-19:00): 4
+- restriction:conditional=no_left_turn @ (10:00-12:00,16:00-18:00): 1
+- restriction:conditional=no_u_turn @ (06:00-09:00,15:00-19:00): 1
+- restriction:conditional=no_straight_on @ (23:00-04:00): 2
+- restriction:conditional=no_straight_on @ (20:00-06:00,09:00-16:00): 3
+- restriction:conditional=no_right_turn @ (20:00-06:00,09:00-16:00): 4
+- restriction:conditional=no_left_turn @ (20:00-06:00,09:00-16:00): 1
+- restriction:conditional=no_left_turn @ (23:00-05:00): 1
+- restriction:conditional=no_straight_on @ (05:45-22:00): 1
+- restriction:conditional=no_right_turn @ (05:45-22:00): 2
+- restriction:conditional=no_left_turn @ (05:45-22:00): 1
+- restriction:conditional=no_right_turn @ (20:00-06:00, 09:00-16:00): 1
+- restriction:conditional=no_left_turn @ (06:00:09:00,16:00-19:00): 1
+- restriction:conditional=no_right_turn @ (06:00-12:00,15:00-21:00): 1
+- restriction:conditional=no_straight_on @ (16:00-19:00): 6
+- restriction:conditional=no_straight_on @ (Fr 19:00-23:59; Sa-Su 00:00-23:59): 13
+- restriction:conditional=no_left_turn @ (Fr 19:00-23:59; Sa-Su 00:00-23:59): 7
+- restriction:conditional=only_straight_on @ (height>4): 2
+- restriction:conditional=no_straight_on @ (Fr 19:00-23:59; Sa-Su 06:00-23:59): 2
+- restriction:conditional=no_right_turn @ (Fr 19:00-23:59; Sa-Su 06:00-23:59): 1
+- restriction:conditional=no_left_turn @ (Fr 19:00-23:59; Sa-Su 06:00-23:59): 1
+- restriction:conditional=no_right_turn @ (16:00-18:00): 6
+- restriction:conditional=no_left_turn @ (Sa-Su 00:00-02:00,18:30-23:59): 2
+- restriction:conditional=no_right_turn @ (Sa-Su 00:00-02:00,18:30-23:59): 1
+- restriction:conditional=no_straight_on @ (Sa-Su 00:00-02:00,18:30-23:59): 2
+- restriction:conditional=no_right_turn @ (06:00-08:00,16:00-20:00): 7
+- restriction:conditional=no_straight_on @ (06:00-08:00,16:00-20:00): 8
+- restriction:conditional=no_left_turn @ (06:00-10:00): 1
+- restriction:conditional=only_right_turn @ (height >4.1): 2
+- restriction:conditional=no_straight_on @ (06:00-19:00): 2
+- restriction:conditional=no_right_turn @ (17:00-20:00): 1
+- restriction:conditional=no_left_turn @ (17:00-20:00): 1
+- restriction:conditional=no_right_turn @ (16:00-20:00): 1
+- restriction:conditional=no_straight_on @ (16:00-20:00): 1
+- restriction:conditional=no_straight_on @ (17:00-20:00): 1
+- restriction:conditional=no_left_turn @ (Fr-Su 18:30-23:59): 2
+- restriction:conditional=no_straight_on @ (Fr-Su 18:30-23:59): 2
+- restriction:conditional=no_right_turn @ (Fr-Su 18:30-23:59): 1
+- restriction:conditional=no_right_turn @ (Fr-Su 18:00-23:59): 7
+- restriction:conditional=no_straight_on @ (Fr-Su 18:00-23:59): 8
+- restriction:conditional=no_left_turn @ (Fr-Su 18:00-23:59): 5
+- restriction:conditional=no_left_turn @ (06:00-08:00; 16:00-18:00): 2
+- restriction:conditional=no_left_turn @ (06:00-08:00,11:00-13:00,16:30-18:00): 2
+- restriction:conditional=no_left_turn @ (Mo-Sa 11:00-12:00,16:00-17:30): 1
+- restriction:conditional=no_right_turn @ (06:00-18:00): 2
+- restriction:conditional=no_left_turn @ (06:00-18:00): 1
+- restriction:conditional=no_u_turn @ (06:00-09:00,16:00-18:00): 4
+- restriction:conditional=no_right_turn @ (07:00-08:30, 16:00-18:30): 4
+- restriction:conditional=no_straight_on @ (07:00-08:30, 16:00-18:30): 2
+- restriction:conditional=no_u_turn @ (07:00-09:00,14:00-16:00): 1
+- restriction:conditional=no_left_turn @ (Fr-Sa 18:30-23:59; Sa-Su 00:00-02:00): 2
+- restriction:conditional=no_right_turn @ (Fr-Sa 18:30-23:59; Sa-Su 00:00-02:00): 3
+- restriction:conditional=no_straight_on @ (Fr-Sa 18:30-23:59; Sa-Su 00:00-02:00): 1
+- restriction:conditional=no_right_turn @ (06:00-09:00,16:00-20:00): 3
+- restriction:conditional=no_left_turn @ (06:30-08:30,16:30-19:30): 2
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:00-20:00)): 1
+- restriction:conditional=no_right_turn @ (06:00-08:30,16:30-18:00): 1
+- restriction:conditional=no_straight_on @ (22:00-05:00): 4
+- restriction:conditional=no_left_turn @ (16:00-22:00): 2
+- restriction:conditional=no_right_turn @ (16:00-22:00): 2
+- restriction:conditional=no_straight_on @ (16:00-22:00): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00; 16:00-19:00): 1
+- restriction:conditional=no_left_turn @ (00:01-05:00,22:00-23:59): 1
+- restriction:conditional=no_right_turn @ (00:01-05:00,22:00-23:59): 1
+- restriction:conditional=no_left_turn @ (06:30-08:30,16:00-19:00): 1
+- restriction:conditional=no_right_turn @ (06:00-09:00, 16:00-20:00): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00, 16:00-20:00): 1
+- restriction:conditional=no_left_turn @ (06:00-09:00, 16:00-20:00): 3
+- restriction:conditional=no_right_turn @ (06:30-07:30,10:30-13:30,16:00-17:30): 1
+- restriction:conditional=no_left_turn @ (06:30-07:30,10:30-13:30,16:00-17:30): 1
+- restriction:conditional=no_straight_on @ (06:00-08:00,16:30-18:30): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:30-18:30): 3
+- restriction:conditional=no_right_turn @ (06:00-09:00): 13
+- restriction:conditional=no_right_turn @ (06:30-09:00,16:00-20:00): 2
+- restriction:conditional=no_left_turn @ (06:30-09:00,16:00-20:00): 1
+- restriction:conditional=no_straight_on @ (06:30-09:00,16:00-20:00): 3
+- restriction:conditional=no_left_turn @ (11:00-14:00,16:00-18:00): 1
+- restriction:conditional=no_straight_on @ (Mo-Sa 11:15-11:45,16:30-17:30): 1
+- restriction:conditional=no_u_turn @ (weight>3.5): 1
+- restriction:conditional=no_left_turn @ (17:00-18:00): 1
+- restriction:conditional=no_right_turn @ (17:00-18:00): 1
+- restriction:conditional=no_right_turn @ (06:30-08:00): 1
+- restriction:conditional=no_left_turn @ (06:30-08:00): 1
+- restriction:conditional=no_left_turn @ (00:00-06:00,09:00-17:00,19:00-23:59): 1
+- restriction:conditional=no_right_turn @ (00:00-06:00,09:00-17:00,19:00-23:59): 1
+- restriction:conditional=no_left_turn @ (11:00-13:00,16:00-18:00): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00,17:00-20:00): 3
+- restriction:conditional=no_straight_on @ (00:00-06:00,08:00-17:00,19:00-23:59): 2
+- restriction:conditional=no_u_turn @ (06:00-08:00, 16:00-18:00): 1
+- restriction:conditional=no_right_turn @ (06:00-07:00,11:00-12:00,16:30-18:00): 2
+- restriction:conditional=no_right_turn @ (Mo-Sa 06:00-07:00,11:00-12:00,16:30-18:00): 2
+- restriction:conditional=no_right_turn @ (06:00-07:30,11:00-12:30,16:30-18:30): 1
+- restriction:conditional=no_left_turn @ (06:30-09:00,16:30-19:00): 1
+- restriction:conditional=no_right_turn @ (06:00-08:00,16:30-18:30): 1
+- restriction:conditional=no_straight_on @ (05:00-22:00): 1
+- restriction:conditional=no_straight_on @ (07:00-20:00): 1
+- restriction:conditional=no_right_turn @ (Sa-Su 18:00-24:00): 2
+- restriction:conditional=no_right_turn @ (06:00-08:00; 16:00-18:00): 1
+- restriction:conditional=no_right_turn @ (06:00-09:00; 16:00-19:30): 3
+- restriction:conditional=only_right_turn @ (06:30-08:30,16:30-18:00): 1
+- restriction:conditional=no_left_turn @ (06:00-12:00): 1
+- restriction:conditional=no_u_turn @ (05:00-20:00): 4
+- restriction:conditional=no_right_turn @ (06:00-09:00; 16:30-19:30): 1
+- restriction:conditional=no_u_turn @ (15:00-18:00): 2
+- restriction:conditional=no_left_turn @ (15:00-18:00): 2
+- restriction:conditional=no_right_turn @ (06:00-09:00, 16:00-19:30): 1
+- restriction:conditional=no_right_turn @ (Mo-Fr 06:30-07:00, 10:30-11:00, 16:30-17:30): 1
+- restriction:conditional=no_straight_on @ (Mo-Fr 06:30-07:00, 10:30-11:00, 16:30-17:30): 1
+- restriction:conditional=no_left_turn @ (Mo-Fr 06:00-20:00): 1
+- restriction:conditional=no_right_turn @ (06:30-12:00): 1
+- restriction:conditional=no_left_turn @ (06:00-09:00, 16:00-19:00): 2
+- restriction:conditional=no_straight_on @ (weight>3.5): 1
+- restriction:conditional=no_right_turn @ (weight>3.5): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00, 16:30-18:30): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00,16:00-21:00): 1
+- restriction:conditional=no_straight_on @ (06:00-08:00, 16:00-18:00): 4
+- restriction:conditional=no_right_turn @ (06:00-07:00, 16:00-17:00): 1
+- restriction:conditional=no_left_turn @ (06:30-09:00, 16:30-20:00): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00; 16:00-19:30): 2
+- restriction:conditional=no_left_turn @ (06:30-09:00; 16:00-20:00): 1
+- restriction:conditional=no_left_turn @ (06:00-09:00; 16:00-19:30): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00, 16:00-19:00): 1
+- restriction:conditional=no_left_turn @ (06:00-08:00,11:00-13:00,16:30-18:30): 1
+- restriction:motorcar=no_right_turn: 3
+- restriction:conditional=no_right_turn @ (06:00-09:00, 16:00-19:00 ): 1
+- restriction:conditional=only_right_turn @ (06:00-08:00,10:30-13:30,16:30-18:30): 1
+- restriction:motorcar=only_right_turn: 1
+- restriction:motorcar=no_left_turn: 3
+- restriction:conditional=no_u_turn @ (17:00-19:00): 2
+- restriction:conditional=no_straight_on @ (16:00-18:00): 2
+- restriction:conditional=no_left_turn @ (06:00-08:00,16:30-19:00): 1
+- restriction:conditional=no_u_turn @ (06:00-08:00,16:30-18:30): 1
+- restriction:conditional=no_left_turn @ (18:00-23:59, 00:00-03:00): 1
+- restriction:conditional=no_right_turn @ (18:00-23:59, 00:00-03:00): 1
+- restriction:conditional=no_straight_on @ (18:00-23:59, 00:00-03:00): 1
+- restriction:conditional=no_right_turn @ (08:30-10:30, 14:30-16:30): 1
+- restriction:conditional=no_straight_on @ (08:30-10:30, 14:30-16:30): 1
+- restriction:conditional=no_left_turn @ (06:00-08:30, 16:30-20:00): 1
+- restriction:conditional=no_right_turn @ (06:00-08:30, 16:30-20:00): 1
+- restriction:conditional=no_straight_on @ (16:30-19:00): 1
+- restriction:conditional=no_right_turn @ (16:30-19:00): 1
+- restriction:conditional=no_left_turn @ (16:30-19:00): 1
+- restriction:conditional=no_left_turn @ (06:30-8:30,16:00-19:00): 1
+- restriction:conditional=no_left_turn @ (06:30-08:00,16:00-19:00): 1
+- restriction:conditional=no_straight_on @ (06:00-09:00, 16:00-19:30): 1
+- restriction:conditional=no_u_turn @ (6:00-22:00): 1
+- restriction:conditional=no_right_turn @ (06:00-08:30; 16:00-19:00): 1
+- restriction:conditional=no_right_turn @ (06:00-08:00, 15:30-17:00): 3
+- restriction:conditional=no_straight_on @ (06:00-08:00, 15:30-17:00): 3
+- restriction:conditional=no_left_turn @ (06:00-08:00, 15:30-17:00): 2
+- restriction:conditional=no_right_turn @ (06:00-07:30, 10:00-13:30, 16:00-17:30): 1
+- restriction:conditional=no_left_turn @ (06:00-07:30, 10:00-13:30, 16:00-17:30): 1
+- restriction:conditional=no_straight_on @ (06:00-07:00,11:00-12:00,16:30-18:00): 2
+- restriction:conditional=no_left_turn @ (06:00-07:00, 10:00-12:30, 16:00-17:30): 1
+- restriction:conditional=no_right_turn @ (06:00-07:00, 10:00-12:30, 16:00-17:30): 1
+- restriction:conditional=no_right_turn @ (06:00-07:00, 10:00-11:30, 16:00-17:00): 1
+- restriction:conditional=no_right_turn @ (06:00-19:00): 1
+- restriction:conditional=no_left_turn @ (06:00-19:00): 1
+- restriction:conditional=no_right_turn @ (Mo-Su 06:00-09:00,16:00-19:00): 2
+- restriction:conditional=no_left_turn @ (06:00-09:00): 6
+- restriction:conditional=no_right_turn @ (16:00-19:30): 5
+- restriction:conditional=no_left_turn @ (16:00-19:30): 12
+- restriction=no_u_turn @ (06:00-22:00): 2
+- restriction:conditional=no_right_turn @ (06:00-09:00, 16:00-19:00): 2
+- restriction:conditional=no_straight_on @ (Mo-Fr 16:00-19:30): 22
+- restriction:conditional=no_straight_on @ (Mo-Fr 06:00-09:00): 21
+- restriction:conditional=no_straight_on @ (15:00-17:00): 7
+- restriction:conditional=no_right_turn @ (15:00-17:00): 3
+- restriction:conditional=no_left_turn @ (15:00-17:00): 3
+- restriction:conditional=no_right_turn @ (17:00-19:00): 1
+- restriction:conditional=no_left_turn @ (6:00-22:00): 1
+- restriction:conditional=no_left_turn @ (06:00-09:00, 16:00-19:30)): 1
+- restriction:conditional=no_left_turn @ (11:00-13:00, 16:00-18:00): 1
+- restriction:conditional=no_right_turn @ (16:30-19:30): 1
+- restriction=no_u_turn @ (06:00-08:00,16:00-18:00): 1
+- restriction=no_left_turn (06:00-08:00,16:00-18:00): 1
+- restriction:conditional=no_straight_on @ (Fr 18:00-23:59; Sa 00:00-23:59; Su 00:00-23:59): 1
+- restriction:conditional=no_right_turn @ (Fr 18:00-23:59; Sa 00:00-23:59; Su 00:00-23:59): 1
+- restriction:conditional=no_left_turn @ (Fr 18:00-23:59; Sa 00:00-23:59; Su 00:00-23:59): 1
+- restriction:conditional=no_left_turn @ (07:00-08:30, 16:00-18:30): 6
+- restriction:conditional=no_right_turn @ (07:00-08:00,16:00-17:00): 1
+- restriction:conditional=no_straight_on @ (07:00-08:00,16:00-17:00): 1
+- restriction=no_u_turn @ (06:30-08:30,16:30-18:30): 1
+- restriction:conditional=no_right_turn @ (06:00-12:00, 15:00-21:00)): 1
+- restriction:conditional=no_u_turn @ (06:00-09:00, 16:00-19:00): 1
+- restriction:conditional=no_left_turn @ (6:00-9:00,16:00-19:30): 1
+- restriction:conditional=no_left_turn @ (07:00-08:00,16:00-17:00): 1

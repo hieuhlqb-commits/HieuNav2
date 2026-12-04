@@ -60,3 +60,4 @@ __pycache__/
 # Generated audit datasets (retain Markdown and TXT summaries)
 reports/*.csv
 reports/*.json
+*.bak*
