@@ -286,6 +286,41 @@ def _parse_single_conditional(value, tag_key="restriction:conditional"):
         if len(parts) >= 3:
             vehicle = parts[1]
 
+    # Dấu ; ở cấp điều kiện bên trong ngoặc biểu thị các nhánh OR.
+    # Phải tách OR trước AND để giữ đúng thứ tự ưu tiên: (A AND B) OR C.
+    inner_clauses = split_top_level_clauses(condition)
+    if inner_clauses is None:
+        return {
+            "supported": False,
+            "reason": "INVALID_INNER_CLAUSE_PARENS",
+            "raw": condition,
+        }
+
+    if len(inner_clauses) > 1:
+        clauses = []
+        for part in inner_clauses:
+            parsed = _parse_single_conditional(
+                f"{action} @ ({part})",
+                tag_key,
+            )
+            if not parsed.get("supported"):
+                return {
+                    "supported": False,
+                    "reason": "INNER_MULTI_CLAUSE_UNSUPPORTED",
+                    "raw": condition,
+                    "failed_clause": part,
+                    "details": parsed,
+                }
+            clauses.append(parsed)
+
+        return {
+            "supported": True,
+            "action": action,
+            "vehicle": vehicle,
+            "condition_type": "multi_clause",
+            "clauses": clauses,
+        }
+
     and_parts = re.split(r"\s+AND\s+", condition, flags=re.IGNORECASE)
 
     if len(and_parts) > 1:
