@@ -263,11 +263,10 @@ const map = L.map('map', {
 
 /* Nền bản đồ sáng, tối giản hơn OSM mặc định */
 L.tileLayer(
-  'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+  'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   {
-    subdomains:'abcd',
-    maxZoom:20,
-    attribution:'© OpenStreetMap contributors © CARTO'
+    maxZoom:19,
+    attribution:'© OpenStreetMap contributors'
   }
 ).addTo(map);
 
