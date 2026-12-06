@@ -4,79 +4,394 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>HieuNav</title>
+
+<!-- Leaflet CSS: đã sửa đúng đường dẫn -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
 <style>
-*{box-sizing:border-box}
-html,body,#map{height:100%;width:100%;margin:0;font-family:Arial,sans-serif}
-#top{position:absolute;z-index:1000;top:12px;left:12px;right:12px;background:#fff;border-radius:15px;padding:12px;box-shadow:0 3px 16px #0003}
-.brand{font-weight:800;color:#0759bb;font-size:19px;margin-bottom:9px}
-.search{display:flex;gap:7px}
-input{flex:1;min-width:0;border:1px solid #ddd;border-radius:10px;padding:12px;font-size:15px;outline:none}
-button{border:0;border-radius:10px;background:#1265cf;color:white;padding:10px 14px;font-weight:bold}
-#results{max-height:180px;overflow:auto}
-.result{padding:11px 5px;border-bottom:1px solid #eee;font-size:14px}
-#locate{position:absolute;z-index:1000;right:15px;bottom:30px;width:52px;height:52px;border-radius:50%;font-size:23px;box-shadow:0 2px 10px #0004}
-#status{font-size:12px;color:#64748b;margin-top:7px}
+:root {
+  --blue:#1769d2;
+  --dark:#172334;
+  --muted:#718096;
+  --border:#e6eaf0;
+}
+
+* {box-sizing:border-box}
+
+html,body,#map {
+  height:100%;
+  width:100%;
+  margin:0;
+  padding:0;
+  font-family:Roboto,Arial,sans-serif;
+  overflow:hidden;
+}
+
+body {background:#edf1f5}
+
+#map {z-index:1}
+
+/* Thanh tìm kiếm */
+#top {
+  position:absolute;
+  z-index:1000;
+  top:12px;
+  left:12px;
+  right:12px;
+  background:rgba(255,255,255,.97);
+  border:1px solid rgba(220,226,234,.8);
+  border-radius:18px;
+  padding:13px 14px 11px;
+  box-shadow:0 4px 20px rgba(25,45,75,.14);
+  backdrop-filter:blur(12px);
+}
+
+.header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+
+.brand {
+  font-size:21px;
+  font-weight:800;
+  color:var(--blue);
+  letter-spacing:-.5px;
+}
+
+.version {
+  color:#8a96a6;
+  font-size:11px;
+  font-weight:600;
+  margin-left:4px;
+}
+
+.gps-indicator {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  color:#64748b;
+  font-size:11px;
+}
+
+.gps-dot {
+  width:8px;
+  height:8px;
+  background:#22b573;
+  border-radius:50%;
+  box-shadow:0 0 0 3px #22b57322;
+}
+
+.search {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.search input {
+  flex:1;
+  min-width:0;
+  height:48px;
+  border:1px solid #e0e5ec;
+  border-radius:12px;
+  background:#f7f9fc;
+  padding:0 14px;
+  font-size:15px;
+  color:#243247;
+  outline:none;
+}
+
+.search input:focus {
+  border-color:#77a8eb;
+  background:white;
+}
+
+.search button {
+  height:48px;
+  min-width:68px;
+  border:0;
+  border-radius:12px;
+  background:var(--blue);
+  color:white;
+  font-size:15px;
+  font-weight:700;
+  padding:0 15px;
+}
+
+#status {
+  font-size:11px;
+  color:#778497;
+  margin-top:9px;
+  min-height:14px;
+}
+
+#results {
+  max-height:190px;
+  overflow-y:auto;
+  margin-top:5px;
+}
+
+.result {
+  padding:12px 5px;
+  border-bottom:1px solid #edf0f4;
+  font-size:13px;
+  line-height:1.45;
+  color:#344258;
+}
+
+/* Nút định vị */
+#locate {
+  position:absolute;
+  z-index:1000;
+  right:16px;
+  bottom:32px;
+  width:52px;
+  height:52px;
+  border:0;
+  border-radius:50%;
+  background:white;
+  color:var(--blue);
+  font-size:27px;
+  font-weight:600;
+  box-shadow:0 3px 14px #17233430;
+}
+
+/* Nút zoom */
+.leaflet-control-zoom {
+  border:0!important;
+  border-radius:12px!important;
+  overflow:hidden;
+  box-shadow:0 2px 12px #17233420!important;
+  margin-left:14px!important;
+  margin-bottom:28px!important;
+}
+
+.leaflet-control-zoom a {
+  width:40px!important;
+  height:40px!important;
+  line-height:40px!important;
+  color:#334155!important;
+  border:0!important;
+  background:white!important;
+}
+
+.leaflet-control-attribution {
+  font-size:9px!important;
+  background:rgba(255,255,255,.75)!important;
+}
+
+/* Điểm GPS */
+.my-location {
+  width:20px;
+  height:20px;
+  background:#1976ed;
+  border:3px solid white;
+  border-radius:50%;
+  box-shadow:0 1px 7px #0005;
+}
+
+.destination-pin {
+  width:30px;
+  height:30px;
+  border-radius:50% 50% 50% 0;
+  background:#1684e8;
+  border:3px solid white;
+  transform:rotate(-45deg);
+  box-shadow:0 2px 7px #0004;
+}
+
+.destination-pin:after {
+  content:'';
+  position:absolute;
+  width:9px;
+  height:9px;
+  background:white;
+  border-radius:50%;
+  top:8px;
+  left:8px;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius:12px;
+  box-shadow:0 3px 15px #0002;
+}
+
+.leaflet-popup-content {
+  font-size:13px;
+  margin:12px 15px;
+}
+
+@media(max-width:380px) {
+  #top {left:9px;right:9px;top:9px}
+}
 </style>
 </head>
+
 <body>
 <div id="map"></div>
+
 <div id="top">
-  <div class="brand">HieuNav <span style="color:#64748b;font-size:11px">0.1</span></div>
+  <div class="header">
+    <div class="brand">HieuNav<span class="version">0.1</span></div>
+    <div class="gps-indicator">
+      <span class="gps-dot"></span>
+      <span>GPS NAVIGATION</span>
+    </div>
+  </div>
+
   <div class="search">
-    <input id="q" placeholder="Tìm địa điểm, địa chỉ..." />
+    <input id="q" type="search"
+      placeholder="Tìm địa điểm, địa chỉ..."
+      autocomplete="off">
     <button onclick="searchPlace()">Tìm</button>
   </div>
+
   <div id="status">Đang khởi tạo bản đồ...</div>
   <div id="results"></div>
 </div>
-<button id="locate" onclick="HieuNav.locate()">⌖</button>
+
+<button id="locate" onclick="HieuNav.locate()" aria-label="Định vị">⌖</button>
+
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
 <script>
-const map=L.map('map',{zoomControl:false}).setView([16.0,106.0],6);
+const map = L.map('map', {
+  zoomControl:false,
+  preferCanvas:true
+}).setView([16.0,106.0],6);
+
+/* Nền bản đồ sáng, tối giản hơn OSM mặc định */
+L.tileLayer(
+  'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+  {
+    subdomains:'abcd',
+    maxZoom:20,
+    attribution:'© OpenStreetMap contributors © CARTO'
+  }
+).addTo(map);
+
 L.control.zoom({position:'bottomleft'}).addTo(map);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
- maxZoom:19,attribution:'© OpenStreetMap contributors'
-}).addTo(map);
-let marker=null, accuracyCircle=null, destination=null;
-function setStatus(s){document.getElementById('status').textContent=s}
-function setMyLocation(lat,lon,accuracy){
- if(!Number.isFinite(lat)||!Number.isFinite(lon))return;
- if(marker)map.removeLayer(marker);
- if(accuracyCircle)map.removeLayer(accuracyCircle);
- marker=L.marker([lat,lon]).addTo(map).bindPopup('Vị trí của bạn');
- accuracyCircle=L.circle([lat,lon],{radius:accuracy,color:'#1976d2',fillOpacity:.08}).addTo(map);
- if(!window.gotFirstLocation){map.setView([lat,lon],16);window.gotFirstLocation=true}
- setStatus('GPS: '+lat.toFixed(5)+', '+lon.toFixed(5)+' • ±'+Math.round(accuracy)+' m');
+
+let marker=null;
+let accuracyCircle=null;
+let destination=null;
+
+function setStatus(s) {
+  document.getElementById('status').textContent=s;
 }
-function searchPlace(){
- const q=document.getElementById('q').value.trim();
- if(!q)return;
- document.getElementById('results').innerHTML='';
- setStatus('Đang tìm địa điểm...');
- HieuNav.search(q);
+
+function setMyLocation(lat,lon,accuracy) {
+  if(!Number.isFinite(lat)||!Number.isFinite(lon)) return;
+
+  if(marker) map.removeLayer(marker);
+  if(accuracyCircle) map.removeLayer(accuracyCircle);
+
+  const gpsIcon=L.divIcon({
+    className:'',
+    html:'<div class="my-location"></div>',
+    iconSize:[20,20],
+    iconAnchor:[10,10]
+  });
+
+  marker=L.marker([lat,lon],{icon:gpsIcon})
+    .addTo(map)
+    .bindPopup('Vị trí của bạn');
+
+  accuracyCircle=L.circle([lat,lon],{
+    radius:accuracy,
+    color:'#1976ed',
+    weight:1,
+    fillColor:'#1976ed',
+    fillOpacity:.08
+  }).addTo(map);
+
+  if(!window.gotFirstLocation) {
+    map.setView([lat,lon],16);
+    window.gotFirstLocation=true;
+  }
+
+  setStatus(
+    'GPS: '+lat.toFixed(5)+', '+lon.toFixed(5)+
+    ' • ±'+Math.round(accuracy)+' m'
+  );
 }
-function showSearchResults(raw){
- let data;
- try{data=JSON.parse(raw)}catch(e){searchFailed();return}
- const box=document.getElementById('results');box.innerHTML='';
- if(!data.length){setStatus('Không tìm thấy địa điểm');return}
- setStatus('Chọn điểm đến');
- data.forEach(item=>{
-  const row=document.createElement('div');row.className='result';
-  row.textContent=item.display_name;
-  row.onclick=()=>{
-   const lat=Number(item.lat),lon=Number(item.lon);
-   map.setView([lat,lon],16);
-   if(destination)map.removeLayer(destination);
-   destination=L.marker([lat,lon]).addTo(map).bindPopup('Điểm đến').openPopup();
-   box.innerHTML='';setStatus('Đã chọn điểm đến • '+lat.toFixed(5)+', '+lon.toFixed(5));
-  };
-  box.appendChild(row);
- });
+
+function searchPlace() {
+  const q=document.getElementById('q').value.trim();
+  if(!q) return;
+
+  document.getElementById('results').innerHTML='';
+  setStatus('Đang tìm địa điểm...');
+
+  HieuNav.search(q);
 }
-function searchFailed(){setStatus('Lỗi kết nối tìm kiếm. Kiểm tra Internet rồi thử lại.')}
-document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')searchPlace()});
+
+function showSearchResults(raw) {
+  let data;
+
+  try {
+    data=JSON.parse(raw);
+  } catch(e) {
+    searchFailed();
+    return;
+  }
+
+  const box=document.getElementById('results');
+  box.innerHTML='';
+
+  if(!data.length) {
+    setStatus('Không tìm thấy địa điểm');
+    return;
+  }
+
+  setStatus('Chọn điểm đến');
+
+  data.forEach(item=>{
+    const row=document.createElement('div');
+    row.className='result';
+    row.textContent=item.display_name;
+
+    row.onclick=()=>{
+      const lat=Number(item.lat);
+      const lon=Number(item.lon);
+
+      if(!Number.isFinite(lat)||!Number.isFinite(lon)) return;
+
+      map.setView([lat,lon],17);
+
+      if(destination) map.removeLayer(destination);
+
+      const pin=L.divIcon({
+        className:'',
+        html:'<div class="destination-pin"></div>',
+        iconSize:[30,30],
+        iconAnchor:[15,30]
+      });
+
+      destination=L.marker([lat,lon],{icon:pin})
+        .addTo(map)
+        .bindPopup('Điểm đến')
+        .openPopup();
+
+      box.innerHTML='';
+      setStatus(
+        'Đã chọn điểm đến • '+
+        lat.toFixed(5)+', '+lon.toFixed(5)
+      );
+    };
+
+    box.appendChild(row);
+  });
+}
+
+function searchFailed() {
+  setStatus('Lỗi kết nối tìm kiếm. Kiểm tra Internet rồi thử lại.');
+}
+
+document.getElementById('q').addEventListener('keydown',e=>{
+  if(e.key==='Enter') searchPlace();
+});
 </script>
 </body>
 </html>
